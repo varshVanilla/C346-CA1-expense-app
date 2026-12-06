@@ -46,3 +46,5 @@ const datasource = [
 - `react-native-screens` and `react-native-safe-area-context`
 - `@react-native-picker/picker`
 - `@react-native-async-storage/async-storage`
+
+Recording Presentation Link: https://drive.google.com/file/d/1nWyFPSyxoao9kb5GqDMrJAhrC5ZKC_xi/view?usp=sharing
